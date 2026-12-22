@@ -1,0 +1,29 @@
+name: Build macOS DMG
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build WaterWidget_Mac.dmg
+        run: |
+          chmod +x build_mac.sh
+          ./build_mac.sh
+
+      - name: Upload WaterWidget_Mac.dmg
+        uses: actions/upload-artifact@v4
+        with:
+          name: WaterWidget_Mac
+          path: dist/WaterWidget_Mac.dmg
