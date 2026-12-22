@@ -1,0 +1,11 @@
+{
+  "character": "cat",
+  "cups_count": 3,
+  "steps_per_cup": 4,
+  "ml_per_step": 150,
+  "always_on_top": true,
+  "reminder_enabled": true,
+  "reminder_minutes": 45,
+  "window_x": -432,
+  "window_y": 1073
+}

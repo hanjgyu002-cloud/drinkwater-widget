@@ -1,0 +1,14 @@
+{
+  "id": "black_cat",
+  "name": "검정 고양이",
+  "water_top_color": "#7CCBFF",
+  "water_bottom_color": "#45A7F5",
+  "water_surface_color": "#BCE6FF",
+  "accent_color": "#45A7F5",
+  "bubble_messages": [
+    "물 마실 시간입니다",
+    "수분을 보충하세요",
+    "남은 물을 확인하세요"
+  ],
+  "done_message": "목표량 달성 완료"
+}
